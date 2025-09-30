@@ -27,7 +27,7 @@ No hidden costs. No complexity. Just powerful tools, beautiful design, and real 
 
 1. **Seller uploads** a digital product (course, template, software, etc.)
 2. **Buyer purchases** with credit card, PayPal, or bank transfer
-3. **7.77% commission** goes to VirLora (sent automatically to `souaadhedjer1509@gmail.com`)
+3. **7.77% commission** goes to VirLora
 4. **92.23% of earnings** go directly to the seller
 5. **Instant download** for the buyer
 
